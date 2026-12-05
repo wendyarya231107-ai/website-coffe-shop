@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KOPI SENJA — Kedai Kopi &amp; Teman Senja</title>
+  <meta name="description" content="KOPI SENJA, kedai kopi dengan biji pilihan Nusantara, suasana hangat, dan menu yang nyaman dinikmati kapan saja.">
+  <meta name="theme-color" content="#14100d">
+
+  <!-- Font elegan dari Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#beranda" class="logo">KOPI <span>SENJA</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Specialty Coffee · Nusantara</p>
+          <h1>Seduh Senja,<br><em>Nikmati Jeda.</em></h1>
+          <p class="hero-desc">Secangkir kopi hangat dari biji pilihan, diseduh dengan sepenuh hati. Tempat singgah paling tenang setelah hari yang panjang.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+            <a href="#" class="btn btn-outline" data-wa>Pesan via WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+               alt="Secangkir kopi hangat di atas meja kayu">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TENTANG ============ -->
+    <section class="section" id="tentang">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&w=900&q=80"
+               alt="Suasana hangat di dalam kedai kopi" loading="lazy">
+        </div>
+
+        <div class="about-text reveal">
+          <p class="eyebrow dark">Tentang Kami</p>
+          <h2>Kopi yang baik lahir dari waktu yang tenang</h2>
+          <p>KOPI SENJA adalah kedai kecil yang percaya bahwa secangkir kopi bisa menjadi alasan untuk berhenti sejenak. Kami memilih biji dari petani lokal, menyangrainya dengan teliti, dan menyajikannya dalam suasana yang hangat.</p>
+          <p>Datang sendiri untuk membaca, bertemu teman lama, atau sekadar menikmati langit jingga sore hari. Di sini, semua orang boleh berlama-lama.</p>
+
+          <div class="stats">
+            <div><strong>100%</strong><span>Biji Nusantara</span></div>
+            <div><strong>15+</strong><span>Menu Pilihan</span></div>
+            <div><strong>7 Hari</strong><span>Buka Setiap Minggu</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section section-alt" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow dark">Menu Kami</p>
+          <h2>Pilih Favoritmu</h2>
+          <p>Tekan tombol + untuk menambah ke pesanan, lalu kirim langsung lewat WhatsApp.</p>
+        </div>
+
+        <div class="tabs reveal" id="menuTabs" role="tablist" aria-label="Kategori menu">
+          <button class="tab active" role="tab" aria-selected="true" data-category="kopi">Kopi</button>
+          <button class="tab" role="tab" aria-selected="false" data-category="nonkopi">Non-Kopi</button>
+          <button class="tab" role="tab" aria-selected="false" data-category="makanan">Makanan</button>
+        </div>
+
+        <!-- Daftar menu dibuat otomatis oleh script.js -->
+        <ul class="menu-list" id="menuList"></ul>
+      </div>
+    </section>
+
+    <!-- ============ GALERI ============ -->
+    <section class="section" id="galeri">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow dark">Galeri</p>
+          <h2>Momen di KOPI SENJA</h2>
+          <p>Ketuk foto untuk memperbesar.</p>
+        </div>
+
+        <div class="gallery reveal">
+          <button class="gallery-item" aria-label="Perbesar foto"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Kopi susu di atas meja" loading="lazy"></button>
+          <button class="gallery-item" aria-label="Perbesar foto"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=80" alt="Interior kedai kopi yang hangat" loading="lazy"></button>
+          <button class="gallery-item" aria-label="Perbesar foto"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=80" alt="Latte art di dalam cangkir" loading="lazy"></button>
+          <button class="gallery-item" aria-label="Perbesar foto"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Roti dan pastry segar" loading="lazy"></button>
+          <button class="gallery-item" aria-label="Perbesar foto"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80" alt="Sudut kedai dengan kursi dan meja" loading="lazy"></button>
+          <button class="gallery-item" aria-label="Perbesar foto"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=700&q=80" alt="Biji kopi dan secangkir kopi" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KONTAK ============ -->
+    <section class="section section-dark" id="kontak">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Kunjungi Kami</p>
+          <h2>Alamat &amp; Jam Operasional</h2>
+          <p class="status-line"><span class="status-dot" id="statusDot"></span><span id="openStatus">Memeriksa jam buka…</span></p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card reveal">
+            <h3>Alamat</h3>
+            <p>Jl. Senja Raya No. 12<br>Bandung, Jawa Barat 40111</p>
+            <a class="btn btn-outline btn-small" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/search/?api=1&query=Jl.+Senja+Raya+No.+12+Bandung">Buka di Google Maps</a>
+          </div>
+
+          <div class="card reveal">
+            <h3>Jam Operasional</h3>
+            <table class="hours">
+              <tbody>
+                <tr data-days="1,2,3,4,5"><th>Senin – Jumat</th><td>08.00 – 22.00</td></tr>
+                <tr data-days="0,6"><th>Sabtu – Minggu</th><td>08.00 – 23.00</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="card card-wa reveal">
+            <h3>Pesan Sekarang</h3>
+            <p>Ada pertanyaan atau ingin memesan? Kami balas lewat WhatsApp.</p>
+            <a href="#" class="btn btn-primary" data-wa>Chat via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#beranda" class="logo">KOPI <span>SENJA</span></a>
+      <p class="footer-tag">Seduh senja, nikmati jeda.</p>
+
+      <div class="socials">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+
+      <p class="footer-note">
+        © <span id="year">2026</span> KOPI SENJA. Website ini adalah proyek demo portofolio nonkomersial; kedai, alamat, dan menu hanya fiktif.<br>
+        Foto oleh para fotografer di <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============ TOMBOL PESANAN MENGAMBANG ============ -->
+  <button class="order-fab" id="orderFab" aria-label="Buka pesanan">
+    Pesanan <span class="fab-count" id="fabCount">0</span>
+  </button>
+
+  <!-- ============ PANEL PESANAN ============ -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="order-panel" id="orderPanel" aria-label="Pesanan kamu" aria-hidden="true">
+    <div class="order-head">
+      <h3>Pesanan Kamu</h3>
+      <button class="icon-btn" id="orderClose" aria-label="Tutup pesanan">✕</button>
+    </div>
+
+    <div class="order-body">
+      <p class="order-empty" id="orderEmpty">Belum ada pesanan. Pilih menu lalu tekan tombol +.</p>
+      <ul class="order-list" id="orderList"></ul>
+    </div>
+
+    <div class="order-foot">
+      <div class="order-total"><span>Total</span><strong id="orderTotal">Rp 0</strong></div>
+      <input type="text" id="customerName" class="input" placeholder="Nama kamu (opsional)" autocomplete="name">
+      <a href="#" class="btn btn-primary btn-block" id="sendWA" target="_blank" rel="noopener">Kirim via WhatsApp</a>
+      <button class="link-btn" id="clearOrder">Kosongkan pesanan</button>
+    </div>
+  </aside>
+
+  <!-- ============ LIGHTBOX GALERI ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Tutup">✕</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Foto sebelumnya">‹</button>
+    <img id="lbImg" src="" alt="">
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Foto berikutnya">›</button>
+    <p class="lb-caption" id="lbCaption"></p>
+  </div>
+
+</body>
+</html>
